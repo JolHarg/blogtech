@@ -661,7 +661,7 @@ sudo iptables -A FORWARD -i ppp0 -o wlp7s0 -j ACCEPT&lt;/code&gt;&lt;/pre&gt;
 &lt;p&gt;[2] &lt;a href="https://opensource.org/licenses/BSD-2-Clause"&gt;https://opensource.org/licenses/BSD-2-Clause&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;[3] &lt;a href="https://opensource.org/licenses/BSD-2-Clause"&gt;https://opensource.org/licenses/BSD-3-Clause&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;[4] &lt;a href="https://www.freebsd.org/"&gt;https://www.freebsd.org/&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;[5] &lt;a href="https://www.pcbsd.org/"&gt;https://www.pcbsd.org/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;[5] &lt;a href="https://web.archive.org/web/20150527111410/http://www.pcbsd.org/"&gt;https://web.archive.org/web/20150527111410/http://www.pcbsd.org/&lt;/a&gt; (edit: archived)&lt;/p&gt;
 &lt;p&gt;[6] &lt;a href="https://openbsd.org/"&gt;https://openbsd.org/&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;[7] &lt;a href="https://www.netbsd.org/about/portability.html"&gt;https://www.netbsd.org/about/portability.html&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;[8] &lt;a href="https://www.dragonflybsd.org/features/"&gt;https://www.dragonflybsd.org/features/&lt;/a&gt;&lt;/p&gt;
