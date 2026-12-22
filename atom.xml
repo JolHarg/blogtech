@@ -650,7 +650,7 @@ sudo iptables -A FORWARD -i ppp0 -o wlp7s0 -j ACCEPT&lt;/code&gt;&lt;/pre&gt;
 &lt;/ol&gt;
 &lt;p&gt;Following is a summary of some of the main distributions.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;FreeBSD&lt;/strong&gt;: the most popular BSD distribution, recognised by its support for running servers and famously run on &lt;a href="https://www.freebsd.org/"&gt;[4]&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;PC-BSD&lt;/strong&gt;: touted as "user-friendly", offering an easy install process and simple package installations from self-contained packages. &lt;a href="https://www.pcbsd.org/"&gt;[5]&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;PC-BSD&lt;/strong&gt;: touted as "user-friendly", offering an easy install process and simple package installations from self-contained packages. &lt;a href="https://web.archive.org/web/20150527111410/http://www.pcbsd.org/"&gt;[5]&lt;/a&gt; (update: archived)&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;OpenBSD&lt;/strong&gt;: supposedly the most secure operating system, boasting "Only two remote holes in the default install, in a heck of a long time!" &lt;a href="https://openbsd.org/"&gt;[6]&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;NetBSD&lt;/strong&gt;: a distribution with a small install size, a popular base and excelling at portability with "formal releases for 53 architectures &lt;a href="https://www.netbsd.org/about/portability.html"&gt;[7]&lt;/a&gt;, and has integrated ports for four others", celebrating 20 years since its foundation this year.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Dragonfly BSD&lt;/strong&gt;: a 10-year-old (so still relatively young) distribution famous for its extremely speedy filesystems. &lt;a href="https://www.dragonflybsd.org/features/"&gt;[8]&lt;/a&gt;&lt;/p&gt;
